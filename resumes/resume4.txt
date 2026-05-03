@@ -1,0 +1,1 @@
+Python, Django, AWS, Docker, Kubernetes, Backend, Linux, PostgreSQL, Git

@@ -1,0 +1,1 @@
+JavaScript, React, Node.js, Express, MongoDB, Frontend Development, HTML, CSS, TailwindCSS
